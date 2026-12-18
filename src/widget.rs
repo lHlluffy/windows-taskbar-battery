@@ -222,6 +222,7 @@ fn worker(controller: usize, rx: Receiver<()>) {
         obs.extend(playstation::scan(&api));
         obs.extend(delux.scan(&api));
         obs.extend(mchose.scan(&api));
+        obs.extend(crate::k99::scan(&api));
         obs.extend(mchose_mice.scan(&api));
         obs.extend(corsair.scan(&api));
         obs.extend(rapoo.scan(&api));

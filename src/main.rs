@@ -12,6 +12,7 @@ mod hid_battery;
 mod hyperx;
 mod logitech;
 mod mchose;
+mod k99;
 mod mchose_mouse;
 mod notify;
 mod playstation;
@@ -116,6 +117,7 @@ fn main() {
             obs.extend(delux.scan(&api));
             obs.extend(rapoo.scan(&api));
             obs.extend(mchose::Mchose::default().scan(&api));
+            obs.extend(k99::scan(&api));
             obs.extend(mchose_mouse::MchoseMice::default().scan(&api));
             obs.extend(corsair::Corsair::default().scan(&api));
             obs.extend(corsair_slipstream::CorsairSlipstream::default().scan(&api));
